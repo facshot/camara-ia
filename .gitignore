@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# se descarga solo al iniciar
+hand_landmarker.task
+
+# Claude / asistentes de IA y archivos locales
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.mcp.json
+.env
+.env.*
+!.env.example
+*.log

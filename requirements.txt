@@ -1,0 +1,7 @@
+# El codigo usa la MediaPipe Tasks API (HandLandmarker), disponible en
+# mediapipe >= 1.0. Con versiones 0.10.x habria que usar la vieja API
+# mp.solutions.hands.
+opencv-python>=4.8.0
+mediapipe>=1.0
+numpy>=1.24.0
+raylib>=5.0            # solo para el modo 3D (main3d.py)
